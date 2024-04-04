@@ -1,8 +1,13 @@
 {
   "recommendations": [
+    "golang.go",
     "github.copilot",
-    "github.vscode-pull-request-github",
-    "dbaeumer.vscode-eslint",
-    "ritwickdey.liveserver"
+    "github.vscode-github-actions",
+    "ms-azuretools.vscode-docker",
+    "bierner.markdown-preview-github-styles",
+    "ms-vscode.powershell",
+    "ritwickdey.liveserver",
+    "grapecity.gc-excelviewer",
+    "tamasfe.even-better-toml"
   ]
 }
