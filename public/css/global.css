@@ -1,0 +1,42 @@
+:root { 
+  font-size: 11px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: none;
+  border-radius: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+  a:hover, a:focus { 
+    opacity: 0.6;
+  }
+
+  a:active { 
+    opacity: 0.4;
+  }
+
+body { 
+  width: 100dvw;
+  height: 100dvh;
+  position: relative;
+  touch-action: pan-x pan-y;
+  overflow-y: scroll;
+}
+
+header, footer { 
+  z-index: 1000;
+}
+
+a.icon > picture > img { 
+  height: 3rem;
+  width: auto;
+}
