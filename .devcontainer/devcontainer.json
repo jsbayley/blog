@@ -1,21 +1,29 @@
 {
-	"name": "jamesbayley",
-	"image": "mcr.microsoft.com/devcontainers/javascript-node:0-18",
-	"runArgs": ["--name", "jamesbayleydev"],
-	"forwardPorts": [ 5000 ],
+	"name": "jamesbayley.blog",
+	"runArgs": ["--name", "jamesbayley.blog"],
+	"build": { "dockerfile": "Dockerfile" },
+  "forwardPorts": [3000],
 	"features": {
 		"ghcr.io/devcontainers/features/git:1": {},
-		"ghcr.io/devcontainers/features/github-cli:1": {},
-		"ghcr.io/devcontainers/features/powershell:1": {},
-		"ghcr.io/devcontainers/features/azure-cli:1": {} 
+		"ghcr.io/devcontainers/features/powershell:1": {}
 	},
 	"customizations": {
+		"codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    },
 		"vscode": {
 			"extensions": [
+				"golang.go",
 				"github.copilot",
-				"github.vscode-pull-request-github",
-				"dbaeumer.vscode-eslint",
-				"ritwickdey.liveserver"
+				"github.vscode-github-actions",
+				"ms-azuretools.vscode-docker",
+				"bierner.markdown-preview-github-styles",
+				"ms-vscode.powershell",
+				"ritwickdey.liveserver",
+				"grapecity.gc-excelviewer",
+				"tamasfe.even-better-toml"
 			]
 		}
 	}
