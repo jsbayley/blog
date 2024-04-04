@@ -1,11 +1,5 @@
 <div align="center">
-  <img 
-    width="140px"
-    height="140px" 
-    src=".github/assets/images/waving.png" 
-    alt="Profile Photo."
-  />
-  
+  <img width="140px" height="140px" src=".github/images/waving.png" alt="Profile Photo." />
   <h1>Welcome!</h1>
   <p>I appreciate you stopping by.</p>
 
