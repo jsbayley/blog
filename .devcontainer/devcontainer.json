@@ -1,6 +1,6 @@
 {
-	"name": "jamesbayley.blog",
-	"runArgs": ["--name", "jamesbayley.blog"],
+	"name": "blog",
+	"runArgs": ["--name", "blog"],
 	"build": { "dockerfile": "Dockerfile" },
   "forwardPorts": [3000],
 	"features": {
