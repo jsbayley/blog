@@ -39,4 +39,53 @@ header, footer {
 a.icon > picture > img { 
   height: 3rem;
   width: auto;
+  vertical-align: middle; /* Position in vertical center of header. */
+  margin-inline: 1rem; /* Space adjacent icons. */
+}
+
+header { 
+  text-align: right; /* Position icons to the right of the header. */ 
+  display: block; 
+  position: relative;
+  padding-inline: 3rem; /* Space icons from the right edge of the header. */
+  line-height: 8rem; /* Line-height to match height so vertical alignment works. */
+  height: 8rem;
+  width: 100%;
+}
+
+h1 { 
+  text-align: center;
+  font-size: 4rem;
+}
+
+div { 
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  margin-block: 6rem;
+}
+
+p { 
+  max-width: 40rem;
+  font-size: 1.3rem;
+  text-align: left;
+  line-height: 1.75rem;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  margin-block: 1.4rem;
+}
+
+div > ul { 
+  margin-block: 4rem;
+}
+
+div > ul > li { 
+  list-style: none;
+  font-size: 1.4rem;
+  text-decoration: underline;
+}
+
+div > a { 
+  font-size: 1.4rem;
+  text-decoration: underline;
 }
