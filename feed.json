@@ -1,0 +1,18 @@
+{
+	"version": "https://jsonfeed.org/version/1",
+	"title": "James S. Bayley",
+	"icon": "<no value>",
+	"home_page_url": "https://jsbayley.micro.blog/",
+	"feed_url": "https://jsbayley.micro.blog/feed.json",
+	"items": [
+		
+			{
+				"id": "http://jsbayley.micro.blog/2026/12/30/hello-world.html",
+				
+				"content_html": "<p>Hello, World! 🙋🏼‍♂️</p>\n",
+				"content_text": "Hello, World! 🙋🏼‍♂️\n",
+				"date_published": "2026-12-30T16:50:26+00:00",
+				"url": "https://jsbayley.micro.blog/2026/12/30/hello-world.html"
+			}
+	]
+}
